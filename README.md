@@ -1,2 +1,3 @@
 Esto es un readme de prueba, mi nuevo repositorio, 
-hoy se actualiza
+hoy se actualiza 12-07-2026
+print "hola mundo"
